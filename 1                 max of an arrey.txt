@@ -8,7 +8,7 @@ int main(){
 		cin>>a[i];
         float ma=0;
 	float m=f(a,ma);
-	cout<<endl<<"     max=    "<<m;
+	cout<<endl<<"max= "<<m;
 	getch();
 	return 0;
 	}
@@ -22,4 +22,5 @@ float f(float* x,float max){
 		max=f(x,max);
                 }
                 return max;
+
 	}
