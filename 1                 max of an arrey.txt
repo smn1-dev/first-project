@@ -1,0 +1,25 @@
+//1max of an arrey
+#include "iostream.h"
+#include "conio.h"
+float f(float*,float);
+int main(){
+	float a[5];
+	for(int i=0;i<5;i++)
+		cin>>a[i];
+        float ma=0;
+	float m=f(a,ma);
+	cout<<endl<<"     max=    "<<m;
+	getch();
+	return 0;
+	}
+static int i=-1;
+float max=0;
+float f(float* x,float max){
+	if(i<5){
+        	i++;
+	        if(max<*(x+i))
+		        max=*(x+i);
+		max=f(x,max);
+                }
+                return max;
+	}
